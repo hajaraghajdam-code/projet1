@@ -1,0 +1,7 @@
+.user-card{
+    background-color: rgb(171, 171, 228);
+    border: 2px solid rgb(16, 16, 50);
+    padding: 15px;
+    margin: 10px;
+    border-radius: 10px;
+}

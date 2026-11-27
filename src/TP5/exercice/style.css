@@ -1,0 +1,88 @@
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+}
+
+header {
+  background: #8a9cbe;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.chercher {
+  background: #dceeff;
+  padding: 20px;
+  text-align: center;
+}
+
+.chercher select {
+  margin-left: 10px;
+  padding: 8px;
+}
+
+.formulaire {
+  background: #fff0d9;
+  padding: 20px;
+  margin: 20px auto;
+  width: 350px;
+  border-radius: 10px;
+}
+
+.formulaire form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.formulaire input,
+.formulaire select {
+  padding: 9px;
+}
+
+button {
+  background: #8a9cbe;
+  color: white;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+.resultat {
+  background: #e4f5e8;
+  padding: 20px;
+  margin: 20px;
+  text-align: center;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 12px;
+}
+
+th {
+  background: #8a9cbe;
+  color: white;
+}
+
+tbody tr:nth-child(even) {
+  background: #f1f1f1;
+}
+
+tbody tr:hover {
+  background: #fff0d9;
+}
+
+footer {
+  background: #fff0d9;
+  padding: 20px;
+  text-align: center;
+}

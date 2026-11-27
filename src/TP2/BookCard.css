@@ -1,0 +1,8 @@
+.book {
+    border: 2px solid pink;
+    width: 300px;
+    padding: 20px;
+    margin: 20px auto;
+}
+/*auto : كتعطي المساحة بالتساوي من اليمين واليسار
+/*وبالتالي الـdiv كيمشي للوسط أفقيًا.  
